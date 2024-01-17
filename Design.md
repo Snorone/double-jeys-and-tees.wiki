@@ -1,4 +1,4 @@
-Jesper is the designer in our team and he created or mockup in figma and it looks like this:
+Jesper is the designer in our team and he created the mockup for our site in figma and it looks like this:
 
 mobileversion:
 ![mobile version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1196754709520855081/Skarmbild_2024-01-16_105500.png?ex=65b8c7ad&is=65a652ad&hm=659503ca6091b08cad5c07c2e4210e318cf7409b4f7e2101356d8a16454cb016&)
