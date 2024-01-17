@@ -1,2 +1,7 @@
 Jesper is the designer in our team and he created or mockup in figma and it looks like this:
+
+mobileversion:
 ![mobile version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1196754709520855081/Skarmbild_2024-01-16_105500.png?ex=65b8c7ad&is=65a652ad&hm=659503ca6091b08cad5c07c2e4210e318cf7409b4f7e2101356d8a16454cb016&)
+
+desktopversion:
+https://cdn.discordapp.com/attachments/1196389092561268819/1196814136504483942/Skarmbild_2024-01-16_145118.png?ex=65b8ff05&is=65a68a05&hm=64ba9cdb2e02b9ebce413e2c351efe3a300c9f9f8dfb82f47d83f1c4db1b30e1&
