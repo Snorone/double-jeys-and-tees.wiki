@@ -1,7 +1,6 @@
 Jesper is the designer in our team and he created the sketch and the mockup for our site in figma and it looks like this:
 
 Sketch:
-
 ![sketch](https://cdn.discordapp.com/attachments/1196389092561268819/1198938212542980146/image.png?ex=65c0b939&is=65ae4439&hm=64fae72ce434bb9b29cdb822ce91a9b0f9d8a6898570d52dcb334a3c7f054190&)
 
 mobileversion:
