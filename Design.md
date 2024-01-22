@@ -10,5 +10,4 @@ desktopversion:
 ![desktop version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1196814136504483942/Skarmbild_2024-01-16_145118.png?ex=65b8ff05&is=65a68a05&hm=64ba9cdb2e02b9ebce413e2c351efe3a300c9f9f8dfb82f47d83f1c4db1b30e1&)
 
 mobileversion:
-![darkmode mobile version mockup]
-(https://cdn.discordapp.com/attachments/1196389092561268819/1197132688843341834/Skarmbild_2024-01-17_115742.png?ex=65ba27b2&is=65a7b2b2&hm=9d0b447edf997d3dea5fb5a85409b25bddcd855326572159b898ff4da634256d&)
+![darkmode mobile version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1197132688843341834/Skarmbild_2024-01-17_115742.png?ex=65ba27b2&is=65a7b2b2&hm=9d0b447edf997d3dea5fb5a85409b25bddcd855326572159b898ff4da634256d&)
