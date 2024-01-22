@@ -3,3 +3,4 @@ Our contributors are:
 <br>
 
 Andrea (andjan3) - added sound to the enter button when adding list items
+Yasir (yasir-coding) - added an alert message when submitting a message in contact form
