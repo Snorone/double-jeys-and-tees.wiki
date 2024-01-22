@@ -11,3 +11,6 @@ desktopversion:
 
 mobileversion:
 ![darkmode mobile version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1197132688843341834/Skarmbild_2024-01-17_115742.png?ex=65ba27b2&is=65a7b2b2&hm=9d0b447edf997d3dea5fb5a85409b25bddcd855326572159b898ff4da634256d&)
+
+desktopversion:
+![darkmode desktop version mockup](https://cdn.discordapp.com/attachments/1196389092561268819/1198956624006611065/Skarmbild_2024-01-22_124516.png?ex=65c0ca5e&is=65ae555e&hm=0dab8df2664e9c5e6d02e1a5d3bf7bf0505e3869fbc25db29cb1296af6824ce2&)
