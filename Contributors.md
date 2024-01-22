@@ -2,4 +2,4 @@ This is a school project so we collaborate with others in our class to create di
 Our contributors are:
 <br>
 
-Andrea (andjan3) - added sound to the enter button for adding list items
+Andrea (andjan3) - added sound to the enter button when adding list items
