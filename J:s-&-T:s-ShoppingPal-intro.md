@@ -9,7 +9,7 @@ Tobbe (projectmanager):
 - CSS
 
 Ton:
-- Hamburgare menu
+- Hamburger menu
 - JavaScript
 
 Johanna:
@@ -20,6 +20,6 @@ Johanna:
 
 Jesper:
 - Mockup
-- Grundstruktur CSS
+- Groundstructure CSS
 - Home page
 
