@@ -4,18 +4,16 @@ With ShoppingPal you´ll never forget what you were suppose to buy. This is a si
 
 Our developing team is:
 
-Tobbe: 
-- Animationer
-- fetch api (co)
-- display 
+Tobbe (projectmanager): 
 - darkmode
+- CSS
 
 Ton:
-- Fetch api
 - Hamburgare menu
+- JavaScript
 
 Johanna:
-- HTML foundation
+- Html markup
 - Contact
 - About us
 - Input in Shoppingslist (js)
